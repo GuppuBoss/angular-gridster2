@@ -9,14 +9,14 @@
   "typings": "dist/index.d.ts",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
+    "start": "node init && ng serve",
     "serve": "ng serve",
-    "build": "ng build",
+    "build": "node init && ng build",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e",
-    "build-demo": "ng build --prod --base-href=/angular-gridster2/",
-    "build-npm": "gulp build && ngc -p tsconfig-lib.json",
+    "build-demo": "node init && ng build --prod --base-href=/angular-gridster2/",
+    "build-npm": "node init && gulp build && ngc -p tsconfig-lib.json",
     "deploy-demo": "ngh --dir=demo --repo=https://GH_TOKEN@github.com/tiberiuzuld/angular-gridster2.git --name='Tiberiu Zuld' --email=tiberiuzuld@gmail.com"
   },
   "homepage": "https://tiberiuzuld.github.io/angular-gridster2/angular",
